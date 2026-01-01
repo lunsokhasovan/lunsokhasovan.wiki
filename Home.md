@@ -1,3 +1,3 @@
 Welcome to the my wiki!
 
-There no any infomation yet
+There no any infomation yet...
