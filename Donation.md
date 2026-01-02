@@ -12,12 +12,12 @@ Or [click here](https://pay.ababank.com/oRF8/izlgb3dd) to open link. Account num
 
 # Cryptocurrency
 
-### Bitcoin (BTC):
+## Bitcoin (BTC)
 * `bc1qju7q6x70dck2usjv0huu9sln96ua9l7m9aqtsd`
 * Proton Wallet Bitcoin via Email: `lunsokhasovan@proton.me`
-### Ethereum (ETH):
+## Ethereum (ETH)
 `0x62ec302786D8DA258006A2f91E4323cfCA535B12`
-### Polygon (POL):
+## Polygon (POL)
 `0x62ec302786D8DA258006A2f91E4323cfCA535B12`
-### Solana (SOL):
+## Solana (SOL)
 `8MxMbQVEdWaT5NB6fanugdrWpBBYstdEKbyHgmaDXhE6`
